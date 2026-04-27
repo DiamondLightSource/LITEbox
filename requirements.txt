@@ -1,4 +1,4 @@
 copier
-edge-containers-cli>=3.5.5
+edge-containers-cli>=5.1.0
 pyserial
 aioca
